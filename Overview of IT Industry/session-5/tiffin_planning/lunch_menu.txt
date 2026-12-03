@@ -1,0 +1,5 @@
+Veg Thali - Rs. 100
+Paneer Thali - Rs. 150
+Dal Rice - Rs. 80
+Aloo Paratha - Rs. 60
+Chole Bhature - Rs. 90

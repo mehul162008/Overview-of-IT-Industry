@@ -1,0 +1,160 @@
+Session 3 – Internet & Networking Basics
+
+Task 1: NSLookup Output
+
+1. wikipedia.org
+
+Server: Unknown  
+DNS Server Address: 10.124.111.228
+
+Name: wikipedia.org
+
+Addresses:
+- 2001:df2:e500:ed1a::1 — IPv6
+- 103.102.166.224 — IPv4
+
+
+2. www.flipkart.com
+
+
+Server: Unknown  
+DNS Server Address: 10.124.111.228
+
+Name: e348826.dsca.akamaiedge.net
+
+Addresses:
+- 64:ff9b::687c:3672 — IPv6
+- 64:ff9b::687c:365e — IPv6
+- 104.124.54.94 — IPv4
+- 104.124.54.114 — IPv4
+
+Aliases:
+- www.flipkart.com
+- www.flipkart.com.edgekey.net
+
+
+3. amazon.in
+
+
+Server: Unknown  
+DNS Server Address: 10.124.111.228
+
+Name: amazon.in
+
+Addresses:
+- 64:ff9b::3fd:b065 — IPv6
+- 64:ff9b::3fd:a82b — IPv6
+- 64:ff9b::3fd:aa64 — IPv6
+- 3.253.176.101 — IPv4
+- 3.253.168.43 — IPv4
+- 3.253.170.100 — IPv4
+
+
+4. www.python.org
+
+
+Server: Unknown  
+DNS Server Address: 10.124.111.228
+
+Name: dualstack.python.map.fastly.net
+
+Addresses:
+- 2a04:4e42:fea::223 — IPv6
+- 2a04:4e42:fe7::223 — IPv6
+- 167.82.60.223 — IPv4
+- 167.82.56.223 — IPv4
+
+Aliases:
+- www.python.org
+
+
+5. github.com
+
+
+Server: Unknown  
+DNS Server Address: 10.124.111.228
+
+Name: github.com
+
+Addresses:
+- 64:ff9b::4bb:f7a0 — IPv6
+- 20.207.73.82 — IPv4
+
+
+
+
+Task 2: DNS Hierarchy
+
+1. wikipedia.org
+.
+.org
+wikipedia.org
+
+2. www.flipkart.com
+.
+.com
+flipkart.com
+www.flipkart.com
+
+3. amazon.in
+.
+.in
+amazon.in
+
+4. www.python.org
+.
+.org
+python.org
+www.python.org
+
+5. github.com
+.
+.com
+github.com
+
+
+
+Task 3: HTTP Request and Response
+
+
+Website 1: Wikipedia
+
+Browser: Google Chrome
+
+| Name | Method | Status | Type |
+|---|---|---|---|
+| ImageWikipedia-logo-v2@2x.png | GET | 200 | png |
+| index-90ec2e9bbd.js | GET | 200 | script |
+
+
+Website 2: Example.com
+
+
+| Name | Method | Status | Type |
+|---|---|---|---|
+| this-page-does-not-exist-12345 | GET | 404 | document |
+
+
+
+
+
+Task 4: Tiffin Network Map
+
+
+| Activity | Protocol | Status Code |
+|---|---|---|
+| Open menu page | HTTPS | 200 |
+| Open a deleted meal page | HTTPS | 404 |
+| Place an order while the server crashes | HTTPS | 500 |
+| Send the confirmation email | SMTP | none |
+| Upload meal photos | FTP | none |
+
+
+Explanation
+
+
+1. HTTPS is used to securely open the menu page.
+2. A deleted meal page returns 404 Not Found.
+3. A server crash during ordering returns 500 Internal Server Error.
+4. SMTP is used to send confirmation emails.
+5. FTP is used to upload meal photos.
